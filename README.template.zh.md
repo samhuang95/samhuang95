@@ -1,6 +1,6 @@
 <img src="assets/coding-padded.gif" alt="Coding" width="282" align="left">
 
-<h1>黃威儒 Sam Huang</h1>
+<h3>黃威儒 Sam Huang</h3>
 <p>全端工程師・碳盤查 × AI 系統</p>
 
 <p>

@@ -1,6 +1,6 @@
 <img src="assets/coding-padded.gif" alt="Coding" width="282" align="left">
 
-<h1>Sam Huang</h1>
+<h3>Sam Huang</h3>
 <p>Full-Stack Engineer · Carbon Accounting × AI Systems</p>
 
 <p>

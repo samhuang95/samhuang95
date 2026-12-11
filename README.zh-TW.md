@@ -1,6 +1,6 @@
 <img src="assets/coding-padded.gif" alt="Coding" width="282" align="left">
 
-<h1>黃威儒 Sam Huang</h1>
+<h3>黃威儒 Sam Huang</h3>
 <p>全端工程師・碳盤查 × AI 系統</p>
 
 <p>
@@ -73,4 +73,8 @@ Tacet 利用電腦視覺的方式提醒使用者健康，避免長時間未眨�
 
 ---
 
+<<<<<<< HEAD
 <p align="right"><sub>最後更新：2026-12-11 06:05 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
+=======
+<p align="right"><sub>最後更新：2026-12-11 06:32 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
+>>>>>>> ec6583f (Modify the layout)
