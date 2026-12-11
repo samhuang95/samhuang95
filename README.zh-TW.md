@@ -1,7 +1,9 @@
-<h1 align="center">黃威儒 Sam Huang</h1>
-<p align="center">全端工程師・碳盤查 × AI 系統｜.NET 8 / C# ・ Vue 3 ・ MSSQL</p>
+<img src="assets/coding-padded.gif" alt="Coding" width="282" align="left">
 
-<p align="center">
+<h1>黃威儒 Sam Huang</h1>
+<p>全端工程師・碳盤查 × AI 系統</p>
+
+<p>
   <a href="README.md">English</a> ·
   <a href="https://www.linkedin.com/">LinkedIn</a> ·
   <a href="mailto:sam.huang.veda@gmail.com">Email</a> ·
@@ -9,7 +11,9 @@
   <a href="#">作品集</a>
 </p>
 
-比起「會什麼語言」，我更想讓這頁 README 說清楚**我實際做過什麼類型的專案、花多久做出來、做到多大**。技術棧列在最後面，當附錄，不當重點。
+<br clear="left">
+
+比起「會什麼語言」，我更想讓這頁 README 說清楚**我實際做過什麼類型的專案、花多久做出來、做到多大**。
 
 目前身分：全端工程師，同時是中興大學（資工所）在職碩士生；主線工作是企業碳排放管理系統，另外有幾個自己維護專案。
 
@@ -69,15 +73,4 @@ Tacet 利用電腦視覺的方式提醒使用者健康，避免長時間未眨�
 
 ---
 
-<details>
-<summary>技術棧（附錄）</summary>
-<br>
-
-**後端：** C# ・ .NET 8 ・ Entity Framework Core ・ Dapper ・ AutoMapper
-**前端：** Vue 3
-**資料庫：** MSSQL
-**其他：** NPOI ・ Docker ・ Three.js ・ LLM 應用（RAG / 工具檢索）
-
-</details>
-
-<p align="right"><sub>最後更新：2026-12-10 09:17 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
+<p align="right"><sub>最後更新：2026-12-11 06:02 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
