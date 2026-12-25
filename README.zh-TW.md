@@ -73,4 +73,4 @@ Tacet 利用電腦視覺的方式提醒使用者健康，避免長時間未眨�
 
 ---
 
-<p align="right"><sub>最後更新：2026-12-24 01:15 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
+<p align="right"><sub>最後更新：2026-12-25 01:11 UTC（GitHub Actions 自動產生，資料來源見 <code>projects.json</code>）</sub></p>
